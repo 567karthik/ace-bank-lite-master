@@ -1,0 +1,632 @@
+27-Feb-2026 09:22:51.525 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.18
+27-Feb-2026 09:22:51.531 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 10:22:57 UTC
+27-Feb-2026 09:22:51.531 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.18.0
+27-Feb-2026 09:22:51.532 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+27-Feb-2026 09:22:51.532 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Feb-2026 09:22:51.532 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Feb-2026 09:22:51.532 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\avadh\.jdks\temurin-21.0.10
+27-Feb-2026 09:22:51.532 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+27-Feb-2026 09:22:51.532 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+27-Feb-2026 09:22:51.532 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 09:22:51.533 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 09:22:51.547 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Feb-2026 09:22:51.547 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Feb-2026 09:22:51.547 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Feb-2026 09:22:51.547 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Feb-2026 09:22:51.548 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Feb-2026 09:22:51.548 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 09:22:51.548 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 09:22:51.548 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\avadh\Downloads\ace-bank-lite-master\temp
+27-Feb-2026 09:22:51.549 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\avadh\Downloads\ace-bank-lite-master\conf\logging.properties
+27-Feb-2026 09:22:51.549 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Feb-2026 09:22:51.549 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Users\avadh\AppData\Local\Programs\IntelliJ IDEA\lib\idea_rt.jar=54340
+27-Feb-2026 09:22:51.549 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+27-Feb-2026 09:22:51.549 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+27-Feb-2026 09:22:51.550 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+27-Feb-2026 09:22:51.559 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\avadh\.jdks\temurin-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\avadh\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Users\avadh\AppData\Local\Programs\Python\Launcher\;C:\Users\avadh\AppData\Local\Microsoft\WindowsApps;C:\Users\avadh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\avadh\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\avadh\AppData\Local\Programs\Antigravity\bin;.]
+27-Feb-2026 09:22:51.951 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:22:51.973 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [660] milliseconds
+27-Feb-2026 09:22:52.053 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Feb-2026 09:22:52.053 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.18]
+27-Feb-2026 09:22:52.067 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml]
+27-Feb-2026 09:22:54.149 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+27-Feb-2026 09:22:54.251 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml] has finished in [2,184] ms
+27-Feb-2026 09:22:54.256 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:22:54.286 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2311] milliseconds
+27-Feb-2026 09:23:52.842 INFO [http-nio-9090-exec-10] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 09:23:53.080 INFO [http-nio-9090-exec-10] com.acebank.lite.util.ConnectionManager.runInitScript SQL Schema checked/initialized.
+27-Feb-2026 09:23:53.911 SEVERE [http-nio-9090-exec-10] com.acebank.lite.dao.BankUserDaoImpl.signUp SignUp DB Error: Unknown column 'AADHAAR_NO' in 'field list'
+27-Feb-2026 09:24:22.323 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:24:22.333 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+27-Feb-2026 09:24:22.338 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [ace-bank-lite] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+27-Feb-2026 09:24:22.339 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [ace-bank-lite] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1886)
+ java.base/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 09:24:22.343 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:24:22.370 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:24:30.626 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.18
+27-Feb-2026 09:24:30.632 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 10:22:57 UTC
+27-Feb-2026 09:24:30.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.18.0
+27-Feb-2026 09:24:30.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+27-Feb-2026 09:24:30.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Feb-2026 09:24:30.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Feb-2026 09:24:30.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\avadh\.jdks\temurin-21.0.10
+27-Feb-2026 09:24:30.633 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+27-Feb-2026 09:24:30.634 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+27-Feb-2026 09:24:30.634 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 09:24:30.634 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 09:24:30.648 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Feb-2026 09:24:30.648 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Feb-2026 09:24:30.648 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Feb-2026 09:24:30.648 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Feb-2026 09:24:30.648 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Feb-2026 09:24:30.648 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 09:24:30.650 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 09:24:30.650 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\avadh\Downloads\ace-bank-lite-master\temp
+27-Feb-2026 09:24:30.650 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\avadh\Downloads\ace-bank-lite-master\conf\logging.properties
+27-Feb-2026 09:24:30.650 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Feb-2026 09:24:30.650 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Users\avadh\AppData\Local\Programs\IntelliJ IDEA\lib\idea_rt.jar=50668
+27-Feb-2026 09:24:30.650 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+27-Feb-2026 09:24:30.650 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+27-Feb-2026 09:24:30.650 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+27-Feb-2026 09:24:30.658 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\avadh\.jdks\temurin-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\avadh\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Users\avadh\AppData\Local\Programs\Python\Launcher\;C:\Users\avadh\AppData\Local\Microsoft\WindowsApps;C:\Users\avadh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\avadh\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\avadh\AppData\Local\Programs\Antigravity\bin;.]
+27-Feb-2026 09:24:31.063 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:24:31.086 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [721] milliseconds
+27-Feb-2026 09:24:31.153 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Feb-2026 09:24:31.153 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.18]
+27-Feb-2026 09:24:31.168 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml]
+27-Feb-2026 09:24:32.994 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+27-Feb-2026 09:24:33.075 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml] has finished in [1,906] ms
+27-Feb-2026 09:24:33.079 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:24:33.107 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2018] milliseconds
+27-Feb-2026 09:29:28.392 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 09:29:28.492 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.runInitScript SQL Schema checked/initialized.
+27-Feb-2026 09:29:29.261 SEVERE [http-nio-9090-exec-7] com.acebank.lite.dao.BankUserDaoImpl.signUp SignUp DB Error: Unknown column 'PASSWORD_HASH' in 'field list'
+27-Feb-2026 09:37:29.379 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:37:29.388 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+27-Feb-2026 09:37:29.394 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [ace-bank-lite] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+27-Feb-2026 09:37:29.395 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [ace-bank-lite] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1886)
+ java.base/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 09:37:29.400 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:37:29.426 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:37:33.993 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.18
+27-Feb-2026 09:37:33.999 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 10:22:57 UTC
+27-Feb-2026 09:37:34.000 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.18.0
+27-Feb-2026 09:37:34.000 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+27-Feb-2026 09:37:34.000 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Feb-2026 09:37:34.000 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Feb-2026 09:37:34.000 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\avadh\.jdks\temurin-21.0.10
+27-Feb-2026 09:37:34.000 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+27-Feb-2026 09:37:34.000 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+27-Feb-2026 09:37:34.002 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 09:37:34.002 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 09:37:34.015 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Feb-2026 09:37:34.015 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Feb-2026 09:37:34.015 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Feb-2026 09:37:34.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Feb-2026 09:37:34.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Feb-2026 09:37:34.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 09:37:34.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 09:37:34.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\avadh\Downloads\ace-bank-lite-master\temp
+27-Feb-2026 09:37:34.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\avadh\Downloads\ace-bank-lite-master\conf\logging.properties
+27-Feb-2026 09:37:34.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Feb-2026 09:37:34.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Users\avadh\AppData\Local\Programs\IntelliJ IDEA\lib\idea_rt.jar=64573
+27-Feb-2026 09:37:34.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+27-Feb-2026 09:37:34.016 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+27-Feb-2026 09:37:34.017 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+27-Feb-2026 09:37:34.023 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\avadh\.jdks\temurin-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\avadh\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Users\avadh\AppData\Local\Programs\Python\Launcher\;C:\Users\avadh\AppData\Local\Microsoft\WindowsApps;C:\Users\avadh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\avadh\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\avadh\AppData\Local\Programs\Antigravity\bin;.]
+27-Feb-2026 09:37:34.409 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:37:34.433 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [705] milliseconds
+27-Feb-2026 09:37:34.501 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Feb-2026 09:37:34.502 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.18]
+27-Feb-2026 09:37:34.519 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml]
+27-Feb-2026 09:37:36.300 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+27-Feb-2026 09:37:36.383 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml] has finished in [1,864] ms
+27-Feb-2026 09:37:36.387 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:37:36.414 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1978] milliseconds
+27-Feb-2026 09:38:18.056 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 09:38:18.475 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.runInitScript SQL Schema checked/initialized.
+27-Feb-2026 09:38:19.160 INFO [http-nio-9090-exec-8] com.acebank.lite.util.MailUtil.sendMail Attempting to send email to: karthikeya3231@gmail.com
+27-Feb-2026 09:38:24.179 INFO [http-nio-9090-exec-8] com.acebank.lite.util.MailUtil.sendMail Email sent successfully to karthikeya3231@gmail.com
+27-Feb-2026 09:38:24.200 INFO [http-nio-9090-exec-7] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 09:38:24.242 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 09:38:24.291 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 09:44:19.779 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:44:19.789 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+27-Feb-2026 09:44:19.794 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [ace-bank-lite] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+27-Feb-2026 09:44:19.795 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [ace-bank-lite] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1886)
+ java.base/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 09:44:19.799 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:44:19.802 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:44:26.917 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.18
+27-Feb-2026 09:44:26.924 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 10:22:57 UTC
+27-Feb-2026 09:44:26.925 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.18.0
+27-Feb-2026 09:44:26.925 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+27-Feb-2026 09:44:26.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Feb-2026 09:44:26.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Feb-2026 09:44:26.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\avadh\.jdks\temurin-21.0.10
+27-Feb-2026 09:44:26.926 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+27-Feb-2026 09:44:26.927 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+27-Feb-2026 09:44:26.927 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 09:44:26.927 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 09:44:26.940 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Feb-2026 09:44:26.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Feb-2026 09:44:26.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Feb-2026 09:44:26.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Feb-2026 09:44:26.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Feb-2026 09:44:26.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 09:44:26.941 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 09:44:26.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\avadh\Downloads\ace-bank-lite-master\temp
+27-Feb-2026 09:44:26.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\avadh\Downloads\ace-bank-lite-master\conf\logging.properties
+27-Feb-2026 09:44:26.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Feb-2026 09:44:26.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Users\avadh\AppData\Local\Programs\IntelliJ IDEA\lib\idea_rt.jar=63245
+27-Feb-2026 09:44:26.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+27-Feb-2026 09:44:26.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+27-Feb-2026 09:44:26.942 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+27-Feb-2026 09:44:26.948 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\avadh\.jdks\temurin-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\avadh\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Users\avadh\AppData\Local\Programs\Python\Launcher\;C:\Users\avadh\AppData\Local\Microsoft\WindowsApps;C:\Users\avadh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\avadh\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\avadh\AppData\Local\Programs\Antigravity\bin;.]
+27-Feb-2026 09:44:27.354 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:44:27.376 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [739] milliseconds
+27-Feb-2026 09:44:27.431 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Feb-2026 09:44:27.431 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.18]
+27-Feb-2026 09:44:27.445 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml]
+27-Feb-2026 09:44:29.205 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+27-Feb-2026 09:44:29.290 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml] has finished in [1,845] ms
+27-Feb-2026 09:44:29.295 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:44:29.320 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1943] milliseconds
+27-Feb-2026 09:51:53.127 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:51:53.135 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+27-Feb-2026 09:51:53.149 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:51:53.165 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:53:34.760 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.18
+27-Feb-2026 09:53:34.767 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 10:22:57 UTC
+27-Feb-2026 09:53:34.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.18.0
+27-Feb-2026 09:53:34.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+27-Feb-2026 09:53:34.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Feb-2026 09:53:34.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Feb-2026 09:53:34.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\avadh\.jdks\temurin-21.0.10
+27-Feb-2026 09:53:34.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+27-Feb-2026 09:53:34.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+27-Feb-2026 09:53:34.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 09:53:34.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 09:53:34.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Feb-2026 09:53:34.782 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Feb-2026 09:53:34.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Feb-2026 09:53:34.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Feb-2026 09:53:34.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Feb-2026 09:53:34.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 09:53:34.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 09:53:34.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\avadh\Downloads\ace-bank-lite-master\temp
+27-Feb-2026 09:53:34.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\avadh\Downloads\ace-bank-lite-master\conf\logging.properties
+27-Feb-2026 09:53:34.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Feb-2026 09:53:34.783 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Users\avadh\AppData\Local\Programs\IntelliJ IDEA\lib\idea_rt.jar=53614
+27-Feb-2026 09:53:34.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+27-Feb-2026 09:53:34.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+27-Feb-2026 09:53:34.784 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+27-Feb-2026 09:53:34.789 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\avadh\.jdks\temurin-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\avadh\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Users\avadh\AppData\Local\Programs\Python\Launcher\;C:\Users\avadh\AppData\Local\Microsoft\WindowsApps;C:\Users\avadh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\avadh\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\avadh\AppData\Local\Programs\Antigravity\bin;.]
+27-Feb-2026 09:53:35.192 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:53:35.217 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [717] milliseconds
+27-Feb-2026 09:53:35.272 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Feb-2026 09:53:35.273 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.18]
+27-Feb-2026 09:53:35.287 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml]
+27-Feb-2026 09:53:37.021 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+27-Feb-2026 09:53:37.107 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml] has finished in [1,820] ms
+27-Feb-2026 09:53:37.112 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:53:37.137 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1918] milliseconds
+27-Feb-2026 09:57:00.080 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:57:00.088 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+27-Feb-2026 09:57:00.098 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 09:57:00.102 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:02:03.822 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.18
+27-Feb-2026 10:02:03.828 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 10:22:57 UTC
+27-Feb-2026 10:02:03.829 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.18.0
+27-Feb-2026 10:02:03.829 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+27-Feb-2026 10:02:03.829 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Feb-2026 10:02:03.829 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Feb-2026 10:02:03.829 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\avadh\.jdks\temurin-21.0.10
+27-Feb-2026 10:02:03.829 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+27-Feb-2026 10:02:03.830 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+27-Feb-2026 10:02:03.830 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 10:02:03.830 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 10:02:03.843 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Feb-2026 10:02:03.843 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Feb-2026 10:02:03.844 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Feb-2026 10:02:03.844 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Feb-2026 10:02:03.844 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Feb-2026 10:02:03.844 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 10:02:03.844 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 10:02:03.844 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\avadh\Downloads\ace-bank-lite-master\temp
+27-Feb-2026 10:02:03.844 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\avadh\Downloads\ace-bank-lite-master\conf\logging.properties
+27-Feb-2026 10:02:03.845 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Feb-2026 10:02:03.845 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Users\avadh\AppData\Local\Programs\IntelliJ IDEA\lib\idea_rt.jar=63004
+27-Feb-2026 10:02:03.845 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+27-Feb-2026 10:02:03.845 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+27-Feb-2026 10:02:03.845 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+27-Feb-2026 10:02:03.850 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\avadh\.jdks\temurin-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\avadh\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Users\avadh\AppData\Local\Programs\Python\Launcher\;C:\Users\avadh\AppData\Local\Microsoft\WindowsApps;C:\Users\avadh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\avadh\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\avadh\AppData\Local\Programs\Antigravity\bin;.]
+27-Feb-2026 10:02:04.208 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:02:04.231 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [634] milliseconds
+27-Feb-2026 10:02:04.300 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Feb-2026 10:02:04.301 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.18]
+27-Feb-2026 10:02:04.318 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml]
+27-Feb-2026 10:02:06.178 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+27-Feb-2026 10:02:06.261 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml] has finished in [1,942] ms
+27-Feb-2026 10:02:06.265 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:02:06.291 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2057] milliseconds
+27-Feb-2026 10:02:32.926 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:02:33.203 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.runInitScript SQL Schema checked/initialized.
+27-Feb-2026 10:02:34.368 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:02:34.430 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:02:34.438 INFO [http-nio-9090-exec-7] com.acebank.lite.controllers.Login.doPost User 96892472 logged in successfully.
+27-Feb-2026 10:02:34.447 INFO [http-nio-9090-exec-6] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 10:02:34.492 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:02:34.540 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:02:48.778 INFO [http-nio-9090-exec-5] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:02:48.908 INFO [http-nio-9090-exec-5] com.acebank.lite.controllers.Home.doPost Deposit Status: true
+27-Feb-2026 10:02:48.917 INFO [http-nio-9090-exec-8] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 10:02:48.959 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:02:49.008 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:07:33.726 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:07:33.735 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+27-Feb-2026 10:07:33.740 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [ace-bank-lite] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+27-Feb-2026 10:07:33.740 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [ace-bank-lite] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1886)
+ java.base/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 10:07:33.746 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:07:33.761 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:07:40.161 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.18
+27-Feb-2026 10:07:40.168 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 10:22:57 UTC
+27-Feb-2026 10:07:40.168 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.18.0
+27-Feb-2026 10:07:40.168 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+27-Feb-2026 10:07:40.169 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Feb-2026 10:07:40.169 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Feb-2026 10:07:40.169 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\avadh\.jdks\temurin-21.0.10
+27-Feb-2026 10:07:40.170 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+27-Feb-2026 10:07:40.170 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+27-Feb-2026 10:07:40.170 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 10:07:40.170 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 10:07:40.184 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Feb-2026 10:07:40.184 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Feb-2026 10:07:40.184 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Feb-2026 10:07:40.184 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Feb-2026 10:07:40.184 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Feb-2026 10:07:40.184 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 10:07:40.184 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 10:07:40.184 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\avadh\Downloads\ace-bank-lite-master\temp
+27-Feb-2026 10:07:40.185 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\avadh\Downloads\ace-bank-lite-master\conf\logging.properties
+27-Feb-2026 10:07:40.185 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Feb-2026 10:07:40.185 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Users\avadh\AppData\Local\Programs\IntelliJ IDEA\lib\idea_rt.jar=52604
+27-Feb-2026 10:07:40.185 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+27-Feb-2026 10:07:40.185 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+27-Feb-2026 10:07:40.185 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+27-Feb-2026 10:07:40.192 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\avadh\.jdks\temurin-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\avadh\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Users\avadh\AppData\Local\Programs\Python\Launcher\;C:\Users\avadh\AppData\Local\Microsoft\WindowsApps;C:\Users\avadh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\avadh\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\avadh\AppData\Local\Programs\Antigravity\bin;.]
+27-Feb-2026 10:07:40.556 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:07:40.579 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [639] milliseconds
+27-Feb-2026 10:07:40.631 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Feb-2026 10:07:40.631 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.18]
+27-Feb-2026 10:07:40.647 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml]
+27-Feb-2026 10:07:42.481 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+27-Feb-2026 10:07:42.563 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml] has finished in [1,916] ms
+27-Feb-2026 10:07:42.568 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:07:42.593 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2013] milliseconds
+27-Feb-2026 10:09:02.834 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:02.994 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.runInitScript SQL Schema checked/initialized.
+27-Feb-2026 10:09:04.167 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:04.224 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:04.238 INFO [http-nio-9090-exec-7] com.acebank.lite.controllers.Login.doPost User 96892472 logged in successfully.
+27-Feb-2026 10:09:04.244 INFO [http-nio-9090-exec-10] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 10:09:04.294 INFO [http-nio-9090-exec-10] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:04.337 INFO [http-nio-9090-exec-10] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:37.694 INFO [http-nio-9090-exec-4] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 10:09:37.726 INFO [http-nio-9090-exec-4] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:37.775 INFO [http-nio-9090-exec-4] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:45.273 INFO [http-nio-9090-exec-5] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:45.373 INFO [http-nio-9090-exec-5] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:45.392 INFO [http-nio-9090-exec-5] com.acebank.lite.controllers.Home.doPost Withdrawal Status: SUCCESS
+27-Feb-2026 10:09:45.394 INFO [http-nio-9090-exec-6] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 10:09:45.437 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:45.474 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:56.502 INFO [http-nio-9090-exec-9] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:56.702 INFO [http-nio-9090-exec-9] com.acebank.lite.controllers.Home.doPost Deposit Status: true
+27-Feb-2026 10:09:56.713 INFO [http-nio-9090-exec-8] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 10:09:56.744 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:09:56.790 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:23:21.176 WARNING [http-nio-9090-exec-7] com.acebank.lite.controllers.ErrorHandler.processError 404 Error at: /ace-bank-lite/forgot-password
+27-Feb-2026 10:23:46.571 INFO [http-nio-9090-exec-3] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:23:47.537 INFO [http-nio-9090-exec-3] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:23:47.571 INFO [http-nio-9090-exec-3] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:23:47.578 INFO [http-nio-9090-exec-3] com.acebank.lite.controllers.Login.doPost User 96892472 logged in successfully.
+27-Feb-2026 10:23:47.583 INFO [http-nio-9090-exec-4] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 10:23:47.611 INFO [http-nio-9090-exec-4] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:23:47.645 INFO [http-nio-9090-exec-4] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:24:10.372 INFO [http-nio-9090-exec-9] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:24:10.384 INFO [http-nio-9090-exec-8] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 10:24:10.418 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:24:10.450 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:28:26.242 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:28:26.250 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+27-Feb-2026 10:28:26.256 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [ace-bank-lite] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+27-Feb-2026 10:28:26.256 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [ace-bank-lite] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1886)
+ java.base/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 10:28:26.261 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:28:26.267 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1244)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:854)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 10:28:26.267 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:28:26.268 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1244)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:854)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 10:28:26.268 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1244)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:854)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 10:28:26.268 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1244)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:854)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 10:28:26.269 INFO [mysql-cj-abandoned-connection-cleanup] org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+	java.lang.IllegalStateException: Illegal access: this web application instance has been stopped already. Could not load []. The following stack trace is thrown for debugging purposes as well as to attempt to terminate the thread which caused the illegal access.
+		at org.apache.catalina.loader.WebappClassLoaderBase.checkStateForResourceLoading(WebappClassLoaderBase.java:1244)
+		at org.apache.catalina.loader.WebappClassLoaderBase.getResource(WebappClassLoaderBase.java:854)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.checkThreadContextClassLoader(AbandonedConnectionCleanupThread.java:116)
+		at com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:83)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+		at java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 10:30:43.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.18
+27-Feb-2026 10:30:43.175 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 10:22:57 UTC
+27-Feb-2026 10:30:43.175 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.18.0
+27-Feb-2026 10:30:43.176 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+27-Feb-2026 10:30:43.176 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Feb-2026 10:30:43.176 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Feb-2026 10:30:43.176 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\avadh\.jdks\temurin-21.0.10
+27-Feb-2026 10:30:43.177 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+27-Feb-2026 10:30:43.177 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+27-Feb-2026 10:30:43.178 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 10:30:43.178 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 10:30:43.194 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Feb-2026 10:30:43.194 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Feb-2026 10:30:43.194 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Feb-2026 10:30:43.194 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Feb-2026 10:30:43.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Feb-2026 10:30:43.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 10:30:43.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 10:30:43.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\avadh\Downloads\ace-bank-lite-master\temp
+27-Feb-2026 10:30:43.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\avadh\Downloads\ace-bank-lite-master\conf\logging.properties
+27-Feb-2026 10:30:43.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Feb-2026 10:30:43.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Users\avadh\AppData\Local\Programs\IntelliJ IDEA\lib\idea_rt.jar=54954
+27-Feb-2026 10:30:43.196 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+27-Feb-2026 10:30:43.196 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+27-Feb-2026 10:30:43.196 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+27-Feb-2026 10:30:43.205 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\avadh\.jdks\temurin-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\avadh\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Users\avadh\AppData\Local\Programs\Python\Launcher\;C:\Users\avadh\AppData\Local\Microsoft\WindowsApps;C:\Users\avadh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\avadh\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\avadh\AppData\Local\Programs\Antigravity\bin;.]
+27-Feb-2026 10:30:43.630 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:30:43.657 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [737] milliseconds
+27-Feb-2026 10:30:43.725 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Feb-2026 10:30:43.726 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.18]
+27-Feb-2026 10:30:43.744 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml]
+27-Feb-2026 10:30:45.844 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+27-Feb-2026 10:30:45.938 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml] has finished in [2,194] ms
+27-Feb-2026 10:30:45.942 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:30:45.970 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2311] milliseconds
+27-Feb-2026 10:31:22.053 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:31:22.352 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.runInitScript SQL Schema checked/initialized.
+27-Feb-2026 10:31:23.501 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:31:23.559 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:31:23.578 INFO [http-nio-9090-exec-6] com.acebank.lite.controllers.Login.doPost User 96892472 logged in successfully.
+27-Feb-2026 10:31:23.588 INFO [http-nio-9090-exec-7] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 10:31:23.638 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:31:23.692 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:31:23.753 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:32:10.817 INFO [http-nio-9090-exec-10] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:32:11.023 INFO [http-nio-9090-exec-10] com.acebank.lite.service.BankServiceImpl.applyForLoan Loan application submitted: CAR ₹100000 for account 96892472
+27-Feb-2026 10:32:11.023 INFO [http-nio-9090-exec-10] com.acebank.lite.controllers.LoanApplication.doPost Loan application successful for account: 96892472
+27-Feb-2026 10:32:11.073 INFO [http-nio-9090-exec-10] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:32:11.094 INFO [http-nio-9090-exec-1] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 10:32:11.129 INFO [http-nio-9090-exec-1] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:32:11.173 INFO [http-nio-9090-exec-1] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:32:11.217 INFO [http-nio-9090-exec-1] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 10:38:21.777 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:38:21.787 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+27-Feb-2026 10:38:21.794 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [ace-bank-lite] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+27-Feb-2026 10:38:21.794 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [ace-bank-lite] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1886)
+ java.base/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 10:38:21.800 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 10:38:21.826 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 11:31:12.855 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.18
+27-Feb-2026 11:31:12.861 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 10:22:57 UTC
+27-Feb-2026 11:31:12.862 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.18.0
+27-Feb-2026 11:31:12.862 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+27-Feb-2026 11:31:12.862 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+27-Feb-2026 11:31:12.862 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+27-Feb-2026 11:31:12.862 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\avadh\.jdks\temurin-21.0.10
+27-Feb-2026 11:31:12.862 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+27-Feb-2026 11:31:12.862 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+27-Feb-2026 11:31:12.862 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 11:31:12.863 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 11:31:12.879 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+27-Feb-2026 11:31:12.879 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+27-Feb-2026 11:31:12.879 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+27-Feb-2026 11:31:12.880 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+27-Feb-2026 11:31:12.880 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+27-Feb-2026 11:31:12.880 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+27-Feb-2026 11:31:12.880 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\avadh\Downloads\ace-bank-lite-master
+27-Feb-2026 11:31:12.880 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\avadh\Downloads\ace-bank-lite-master\temp
+27-Feb-2026 11:31:12.880 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\avadh\Downloads\ace-bank-lite-master\conf\logging.properties
+27-Feb-2026 11:31:12.880 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+27-Feb-2026 11:31:12.880 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Users\avadh\AppData\Local\Programs\IntelliJ IDEA\lib\idea_rt.jar=53364
+27-Feb-2026 11:31:12.882 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+27-Feb-2026 11:31:12.882 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+27-Feb-2026 11:31:12.882 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+27-Feb-2026 11:31:12.893 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\avadh\.jdks\temurin-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\avadh\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Users\avadh\AppData\Local\Programs\Python\Launcher\;C:\Users\avadh\AppData\Local\Microsoft\WindowsApps;C:\Users\avadh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\avadh\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\avadh\AppData\Local\Programs\Antigravity\bin;.]
+27-Feb-2026 11:31:13.342 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 11:31:13.371 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [808] milliseconds
+27-Feb-2026 11:31:13.442 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+27-Feb-2026 11:31:13.442 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.18]
+27-Feb-2026 11:31:13.469 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml]
+27-Feb-2026 11:31:15.777 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+27-Feb-2026 11:31:15.888 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml] has finished in [2,418] ms
+27-Feb-2026 11:31:15.894 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 11:31:15.924 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2551] milliseconds
+27-Feb-2026 11:31:41.987 INFO [http-nio-9090-exec-5] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:31:42.258 INFO [http-nio-9090-exec-5] com.acebank.lite.util.ConnectionManager.runInitScript SQL Schema checked/initialized.
+27-Feb-2026 11:31:43.591 INFO [http-nio-9090-exec-5] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:31:43.652 INFO [http-nio-9090-exec-5] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:31:43.845 INFO [http-nio-9090-exec-5] com.acebank.lite.controllers.Login.doPost User 96892472 logged in successfully.
+27-Feb-2026 11:31:43.859 INFO [http-nio-9090-exec-6] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 11:31:43.903 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:31:43.946 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:31:43.993 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:31:54.994 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:31:55.104 INFO [http-nio-9090-exec-7] com.acebank.lite.controllers.Home.doPost Deposit Status: true
+27-Feb-2026 11:31:55.112 INFO [http-nio-9090-exec-8] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 11:31:55.147 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:31:55.192 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:31:55.228 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:01.947 INFO [http-nio-9090-exec-10] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:02.140 INFO [http-nio-9090-exec-10] com.acebank.lite.controllers.Home.doPost Deposit Status: true
+27-Feb-2026 11:32:02.143 INFO [http-nio-9090-exec-2] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 11:32:02.178 INFO [http-nio-9090-exec-2] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:02.219 INFO [http-nio-9090-exec-2] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:02.258 INFO [http-nio-9090-exec-2] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:10.794 INFO [http-nio-9090-exec-1] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:10.837 INFO [http-nio-9090-exec-1] com.acebank.lite.controllers.Home.doPost Deposit Status: true
+27-Feb-2026 11:32:10.844 INFO [http-nio-9090-exec-3] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 11:32:10.877 INFO [http-nio-9090-exec-3] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:10.908 INFO [http-nio-9090-exec-3] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:10.946 INFO [http-nio-9090-exec-3] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:43.991 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:44.006 INFO [http-nio-9090-exec-7] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 11:32:44.028 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:44.067 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:32:44.106 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:33:38.309 INFO [http-nio-9090-exec-3] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:33:38.575 SEVERE [http-nio-9090-exec-3] com.acebank.lite.dao.BankUserDaoImpl.signUp SignUp DB Error: Duplicate entry 'karthikeya3231@gmail.com' for key 'users.EMAIL'
+27-Feb-2026 11:34:25.460 INFO [http-nio-9090-exec-9] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:34:25.644 SEVERE [http-nio-9090-exec-9] com.acebank.lite.dao.BankUserDaoImpl.signUp SignUp DB Error: Duplicate entry '123123123123' for key 'users.AADHAAR_NO'
+27-Feb-2026 11:34:54.642 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:34:55.541 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:34:55.575 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:34:55.577 INFO [http-nio-9090-exec-6] com.acebank.lite.controllers.Login.doPost User 96892472 logged in successfully.
+27-Feb-2026 11:34:55.587 INFO [http-nio-9090-exec-7] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 11:34:55.610 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:34:55.644 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:34:55.679 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:08.626 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:08.804 INFO [http-nio-9090-exec-8] com.acebank.lite.controllers.Home.doPost Withdrawal Status: Limit exceeded. You can only withdraw $379.00 more today.
+27-Feb-2026 11:35:08.810 INFO [http-nio-9090-exec-9] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 11:35:08.843 INFO [http-nio-9090-exec-9] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:08.876 INFO [http-nio-9090-exec-9] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:08.909 INFO [http-nio-9090-exec-9] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:22.074 INFO [http-nio-9090-exec-2] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:22.078 INFO [http-nio-9090-exec-2] com.acebank.lite.controllers.Home.doPost Withdrawal Status: Limit exceeded. You can only withdraw $379.00 more today.
+27-Feb-2026 11:35:22.083 INFO [http-nio-9090-exec-1] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 11:35:22.112 INFO [http-nio-9090-exec-1] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:22.137 INFO [http-nio-9090-exec-1] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:22.165 INFO [http-nio-9090-exec-1] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:38.970 INFO [http-nio-9090-exec-3] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:38.996 INFO [http-nio-9090-exec-3] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:39.008 INFO [http-nio-9090-exec-3] com.acebank.lite.controllers.Home.doPost Withdrawal Status: SUCCESS
+27-Feb-2026 11:35:39.015 INFO [http-nio-9090-exec-4] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 11:35:39.041 INFO [http-nio-9090-exec-4] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:39.063 INFO [http-nio-9090-exec-4] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:39.094 INFO [http-nio-9090-exec-4] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:46.863 INFO [http-nio-9090-exec-6] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:46.865 INFO [http-nio-9090-exec-6] com.acebank.lite.controllers.Home.doPost Withdrawal Status: Limit exceeded. You can only withdraw $377.00 more today.
+27-Feb-2026 11:35:46.874 INFO [http-nio-9090-exec-7] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 11:35:46.896 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:46.926 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:46.954 INFO [http-nio-9090-exec-7] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:56.791 INFO [http-nio-9090-exec-8] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:56.796 INFO [http-nio-9090-exec-8] com.acebank.lite.controllers.Home.doPost Withdrawal Status: Limit exceeded. You can only withdraw $377.00 more today.
+27-Feb-2026 11:35:56.803 INFO [http-nio-9090-exec-9] com.acebank.lite.controllers.Home.updateSessionData Refreshing session data for account: 96892472
+27-Feb-2026 11:35:56.826 INFO [http-nio-9090-exec-9] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:56.850 INFO [http-nio-9090-exec-9] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:35:56.877 INFO [http-nio-9090-exec-9] com.acebank.lite.util.ConnectionManager.establishConnection Database connection established.
+27-Feb-2026 11:45:42.596 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 11:45:42.603 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+27-Feb-2026 11:45:42.610 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [ace-bank-lite] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+27-Feb-2026 11:45:42.610 WARNING [Thread-1] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [ace-bank-lite] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1886)
+ java.base/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:84)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1583)
+27-Feb-2026 11:45:42.617 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-9090"]
+27-Feb-2026 11:45:42.642 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-9090"]

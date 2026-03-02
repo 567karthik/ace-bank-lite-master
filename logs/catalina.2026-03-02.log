@@ -1,0 +1,78 @@
+02-Mar-2026 22:20:49.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.18
+02-Mar-2026 22:20:49.569 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 10:22:57 UTC
+02-Mar-2026 22:20:49.571 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.18.0
+02-Mar-2026 22:20:49.571 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+02-Mar-2026 22:20:49.571 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+02-Mar-2026 22:20:49.571 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+02-Mar-2026 22:20:49.572 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\avadh\.jdks\temurin-21.0.10
+02-Mar-2026 22:20:49.572 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+02-Mar-2026 22:20:49.572 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+02-Mar-2026 22:20:49.572 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\avadh\Downloads\ace-bank-lite-master
+02-Mar-2026 22:20:49.572 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+02-Mar-2026 22:20:49.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+02-Mar-2026 22:20:49.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+02-Mar-2026 22:20:49.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+02-Mar-2026 22:20:49.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+02-Mar-2026 22:20:49.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+02-Mar-2026 22:20:49.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+02-Mar-2026 22:20:49.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\avadh\Downloads\ace-bank-lite-master
+02-Mar-2026 22:20:49.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\avadh\Downloads\ace-bank-lite-master\temp
+02-Mar-2026 22:20:49.584 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\avadh\Downloads\ace-bank-lite-master\conf\logging.properties
+02-Mar-2026 22:20:49.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+02-Mar-2026 22:20:49.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Users\avadh\AppData\Local\Programs\IntelliJ IDEA\lib\idea_rt.jar=62779
+02-Mar-2026 22:20:49.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+02-Mar-2026 22:20:49.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+02-Mar-2026 22:20:49.585 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+02-Mar-2026 22:20:49.590 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\avadh\.jdks\temurin-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\avadh\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Users\avadh\AppData\Local\Programs\Python\Launcher\;C:\Users\avadh\AppData\Local\Microsoft\WindowsApps;C:\Users\avadh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\avadh\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\avadh\AppData\Local\Programs\Antigravity\bin;.]
+02-Mar-2026 22:20:50.020 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-9090"]
+02-Mar-2026 22:20:50.043 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [822] milliseconds
+02-Mar-2026 22:20:50.132 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+02-Mar-2026 22:20:50.133 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.18]
+02-Mar-2026 22:20:50.153 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml]
+02-Mar-2026 22:20:53.539 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+02-Mar-2026 22:20:53.630 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml] has finished in [3,476] ms
+02-Mar-2026 22:20:53.635 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-9090"]
+02-Mar-2026 22:20:53.664 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [3618] milliseconds
+02-Mar-2026 22:25:19.128 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-9090"]
+02-Mar-2026 22:25:19.140 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+02-Mar-2026 22:25:19.155 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-9090"]
+02-Mar-2026 22:25:19.180 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-9090"]
+02-Mar-2026 22:25:45.443 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/11.0.18
+02-Mar-2026 22:25:45.451 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 10:22:57 UTC
+02-Mar-2026 22:25:45.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 11.0.18.0
+02-Mar-2026 22:25:45.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+02-Mar-2026 22:25:45.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+02-Mar-2026 22:25:45.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+02-Mar-2026 22:25:45.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\avadh\.jdks\temurin-21.0.10
+02-Mar-2026 22:25:45.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           21.0.10+7-LTS
+02-Mar-2026 22:25:45.453 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Eclipse Adoptium
+02-Mar-2026 22:25:45.453 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\avadh\Downloads\ace-bank-lite-master
+02-Mar-2026 22:25:45.453 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+02-Mar-2026 22:25:45.467 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+02-Mar-2026 22:25:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+02-Mar-2026 22:25:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+02-Mar-2026 22:25:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+02-Mar-2026 22:25:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+02-Mar-2026 22:25:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\avadh\Downloads\apache-tomcat-11.0.18\apache-tomcat-11.0.18
+02-Mar-2026 22:25:45.468 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\avadh\Downloads\ace-bank-lite-master
+02-Mar-2026 22:25:45.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\avadh\Downloads\ace-bank-lite-master\temp
+02-Mar-2026 22:25:45.469 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\avadh\Downloads\ace-bank-lite-master\conf\logging.properties
+02-Mar-2026 22:25:45.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+02-Mar-2026 22:25:45.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Users\avadh\AppData\Local\Programs\IntelliJ IDEA\lib\idea_rt.jar=56623
+02-Mar-2026 22:25:45.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+02-Mar-2026 22:25:45.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+02-Mar-2026 22:25:45.470 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+02-Mar-2026 22:25:45.477 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\avadh\.jdks\temurin-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.13.11-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\oraclexe\app\oracle\product\11.2.0\server\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\avadh\AppData\Local\Programs\Eclipse Adoptium\jdk-17.0.18.8-hotspot\bin;C:\Users\avadh\AppData\Local\Programs\Python\Launcher\;C:\Users\avadh\AppData\Local\Microsoft\WindowsApps;C:\Users\avadh\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\avadh\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\avadh\AppData\Local\Programs\Antigravity\bin;.]
+02-Mar-2026 22:25:45.873 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-9090"]
+02-Mar-2026 22:25:45.895 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [694] milliseconds
+02-Mar-2026 22:25:45.971 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+02-Mar-2026 22:25:45.971 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/11.0.18]
+02-Mar-2026 22:25:45.986 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml]
+02-Mar-2026 22:25:47.986 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+02-Mar-2026 22:25:48.071 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\avadh\Downloads\ace-bank-lite-master\conf\Catalina\localhost\ace-bank-lite.xml] has finished in [2,084] ms
+02-Mar-2026 22:25:48.077 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-9090"]
+02-Mar-2026 22:25:48.103 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2206] milliseconds
+02-Mar-2026 22:26:01.359 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-9090"]
+02-Mar-2026 22:26:01.371 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+02-Mar-2026 22:26:01.380 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-9090"]
+02-Mar-2026 22:26:01.385 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-9090"]

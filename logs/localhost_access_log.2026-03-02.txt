@@ -1,0 +1,6 @@
+0:0:0:0:0:0:0:1 - - [02/Mar/2026:22:25:50 +0530] "GET /ace-bank-lite HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [02/Mar/2026:22:25:55 +0530] "GET /ace-bank-lite/ HTTP/1.1" 200 1693
+0:0:0:0:0:0:0:1 - - [02/Mar/2026:22:25:55 +0530] "GET /ace-bank-lite/assets/images/bank_hero.svg HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Mar/2026:22:25:55 +0530] "GET /ace-bank-lite/assets/js/app.js HTTP/1.1" 304 -
+0:0:0:0:0:0:0:1 - - [02/Mar/2026:22:25:55 +0530] "GET /ace-bank-lite/assets/css/style.css HTTP/1.1" 200 31383
+0:0:0:0:0:0:0:1 - - [02/Mar/2026:22:25:55 +0530] "GET /favicon.ico HTTP/1.1" 404 683
